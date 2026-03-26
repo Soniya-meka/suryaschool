@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Akshara High School – Nurturing Excellence, Building Futures. Discover quality education, vibrant campus life, and a pathway to success." />
+  <title>Akshara High School – Nurturing Excellence, Building Futures</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== TOP BAR ===================== -->
+  <div class="top-bar" id="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span><i class="fas fa-phone-alt"></i> +91 98765 43210</span>
+        <span><i class="fas fa-envelope"></i> info@aksharahighschool.edu.in</span>
+      </div>
+      <div class="top-bar-right">
+        <span><i class="fas fa-clock"></i> Mon – Sat: 8:00 AM – 5:00 PM</span>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-text-akshara">AKSHARA</span>
+        <span class="logo-sub">HIGH SCHOOL</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li class="has-dropdown">
+          <a href="#about" class="nav-link">About Us <i class="fas fa-chevron-down"></i></a>
+          <ul class="dropdown">
+            <li><a href="#about">Who We Are</a></li>
+            <li><a href="#features">What We Do</a></li>
+            <li><a href="#stats">Achievements</a></li>
+          </ul>
+        </li>
+        <li><a href="#classroom" class="nav-link">Academics</a></li>
+        <li><a href="#courses" class="nav-link">Programs</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-btn">Admissions 2025</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero_banner.png" alt="Akshara High School Campus" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge animate-fade-up" style="animation-delay:0.1s">
+        <i class="fas fa-star"></i> Ranked #1 in the District – 2024
+      </div>
+      <h6 class="hero-subtitle animate-fade-up" style="animation-delay:0.2s">Welcome to</h6>
+      <h1 class="hero-title animate-fade-up" style="animation-delay:0.3s">
+        <span class="hero-school-name">AKSHARA</span><br />
+        <span class="hero-school-sub">HIGH SCHOOL</span>
+      </h1>
+      <p class="hero-desc animate-fade-up" style="animation-delay:0.5s">
+        Nurturing Excellence, Building Futures.<br />
+        Where every student is empowered to achieve their greatest potential.
+      </p>
+      <div class="hero-btns animate-fade-up" style="animation-delay:0.7s">
+        <a href="#courses" class="btn btn-primary" id="hero-explore-btn">Explore Programs</a>
+        <a href="#about" class="btn btn-outline" id="hero-about-btn">
+          <i class="fas fa-play-circle"></i> Discover More
+        </a>
+      </div>
+
+      <div class="hero-stats animate-fade-up" style="animation-delay:0.9s">
+        <div class="hero-stat">
+          <span class="hs-num" data-target="3200">0</span><span class="hs-plus">+</span>
+          <p>Students Enrolled</p>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hs-num" data-target="120">0</span><span class="hs-plus">+</span>
+          <p>Expert Faculty</p>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hs-num" data-target="25">0</span><span class="hs-plus"></span>
+          <p>Years of Excellence</p>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hs-num" data-target="98">0</span><span class="hs-plus">%</span>
+          <p>Pass Rate</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-down" aria-label="Scroll Down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap reveal">
+          <img src="images/about.png" alt="Akshara High School Campus" class="about-img" />
+          <div class="about-img-badge">
+            <div class="badge-inner">
+              <span class="badge-num">25+</span>
+              <span class="badge-text">Years of<br/>Excellence</span>
+            </div>
+          </div>
+          <div class="about-img-card">
+            <i class="fas fa-award"></i>
+            <span>State Board Top School 2024</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal reveal-right">
+          <div class="section-tag">About Akshara</div>
+          <h2 class="section-title">Shaping Tomorrow's<br /><span class="highlight">Leaders Today</span></h2>
+          <p class="about-lead">
+            Akshara High School is a premier educational institution dedicated to holistic development of students through academic excellence, character building, and co-curricular achievements.
+          </p>
+          <p class="about-text">
+            Established in 1999, our school has been a beacon of quality education with state-of-the-art infrastructure, experienced faculty, and a nurturing environment that brings out the best in every child.
+          </p>
+          <div class="about-features">
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-microscope"></i></div>
+              <div>
+                <strong>Modern Labs</strong>
+                <p>Fully equipped Science, Computer & Language labs</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-book-open"></i></div>
+              <div>
+                <strong>Rich Library</strong>
+                <p>Over 15,000 books, journals & digital resources</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-trophy"></i></div>
+              <div>
+                <strong>Award Winning</strong>
+                <p>District & State level academic & sports awards</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-shield-alt"></i></div>
+              <div>
+                <strong>Safe Campus</strong>
+                <p>CCTV surveillance, on-site medical team & guards</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Get Admission Info <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES / WHY CHOOSE US ===================== -->
+  <section class="features section" id="features">
+    <div class="features-bg"></div>
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-tag">Why Choose Us</div>
+        <h2 class="section-title">Why Akshara High School?</h2>
+        <p class="section-desc">We deliver a world-class education experience that prepares students for life beyond the classroom.</p>
+      </div>
+
+      <div class="features-tabs reveal">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="education" id="tab-education">
+            <i class="fas fa-graduation-cap"></i> Best Education
+          </button>
+          <button class="tab-btn" data-tab="faculty" id="tab-faculty">
+            <i class="fas fa-chalkboard-teacher"></i> Expert Faculty
+          </button>
+          <button class="tab-btn" data-tab="campus" id="tab-campus">
+            <i class="fas fa-university"></i> World-Class Campus
+          </button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel active" id="panel-education">
+            <div class="tab-panel-content">
+              <div class="tab-text">
+                <h3>Excellence in Education</h3>
+                <p>Our curriculum is designed to challenge and inspire students, combining rigorous academics with innovative teaching methods. We follow CBSE guidelines enhanced with our own enrichment programs.</p>
+                <ul class="tab-list">
+                  <li><i class="fas fa-check-circle"></i> CBSE Affiliated Curriculum (Class I–XII)</li>
+                  <li><i class="fas fa-check-circle"></i> Personalized learning approach</li>
+                  <li><i class="fas fa-check-circle"></i> Regular assessments & feedback</li>
+                  <li><i class="fas fa-check-circle"></i> Digital learning integration</li>
+                </ul>
+                <a href="#courses" class="btn btn-primary btn-sm">Explore Curriculum</a>
+              </div>
+              <img src="images/classroom.png" alt="Best Education at Akshara" class="tab-img" />
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-faculty">
+            <div class="tab-panel-content">
+              <div class="tab-text">
+                <h3>Experienced Expert Faculty</h3>
+                <p>Our team of 120+ dedicated educators bring passion, expertise, and years of experience to every classroom. Many hold advanced degrees from prestigious universities.</p>
+                <ul class="tab-list">
+                  <li><i class="fas fa-check-circle"></i> 120+ qualified teachers</li>
+                  <li><i class="fas fa-check-circle"></i> Regular professional development</li>
+                  <li><i class="fas fa-check-circle"></i> Student-centered teaching approach</li>
+                  <li><i class="fas fa-check-circle"></i> Mentorship programs</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary btn-sm">Meet Our Faculty</a>
+              </div>
+              <img src="images/teacher.png" alt="Expert Faculty at Akshara" class="tab-img" />
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-campus">
+            <div class="tab-panel-content">
+              <div class="tab-text">
+                <h3>World-Class Campus Facilities</h3>
+                <p>Spanning 15 acres, our campus is a vibrant hub of learning and activity. With modern infrastructure designed to support every aspect of student growth and development.</p>
+                <ul class="tab-list">
+                  <li><i class="fas fa-check-circle"></i> 15-acre eco-friendly campus</li>
+                  <li><i class="fas fa-check-circle"></i> Olympic-size swimming pool & sports complex</li>
+                  <li><i class="fas fa-check-circle"></i> State-of-the-art auditorium</li>
+                  <li><i class="fas fa-check-circle"></i> Smart classrooms & labs</li>
+                </ul>
+                <a href="#about" class="btn btn-primary btn-sm">View Campus Tour</a>
+              </div>
+              <img src="images/about.png" alt="Campus Facilities at Akshara" class="tab-img" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS SECTION ===================== -->
+  <section class="stats section" id="stats">
+    <div class="stats-overlay"></div>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
+          <div class="stat-num" data-target="3200">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Students Enrolled</div>
+        </div>
+        <div class="stat-card reveal" style="animation-delay:0.1s">
+          <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <div class="stat-num" data-target="120">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Expert Teachers</div>
+        </div>
+        <div class="stat-card reveal" style="animation-delay:0.2s">
+          <div class="stat-icon"><i class="fas fa-medal"></i></div>
+          <div class="stat-num" data-target="540">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Awards Won</div>
+        </div>
+        <div class="stat-card reveal" style="animation-delay:0.3s">
+          <div class="stat-icon"><i class="fas fa-percentage"></i></div>
+          <div class="stat-num" data-target="98">0</div>
+          <div class="stat-suffix">%</div>
+          <div class="stat-label">Pass Rate</div>
+        </div>
+        <div class="stat-card reveal" style="animation-delay:0.4s">
+          <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="stat-num" data-target="25">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CLASSROOM / ACADEMICS ===================== -->
+  <section class="classroom section" id="classroom">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-tag">Academics</div>
+        <h2 class="section-title">Your Classroom, <span class="highlight">Your World</span></h2>
+        <p class="section-desc">Explore our enriching academic offerings designed to ignite curiosity and foster a love of learning.</p>
+      </div>
+
+      <div class="classroom-grid">
+        <div class="classroom-card reveal">
+          <div class="cc-icon" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8);">
+            <i class="fas fa-flask"></i>
+          </div>
+          <h3>Science & Technology</h3>
+          <p>Hands-on labs, research projects, and science olympiad training. Biology, Chemistry, Physics & Computer Science taught by PhD holders.</p>
+          <a href="#contact" class="cc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="classroom-card reveal" style="animation-delay:0.1s">
+          <div class="cc-icon" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9);">
+            <i class="fas fa-calculator"></i>
+          </div>
+          <h3>Mathematics</h3>
+          <p>From foundational arithmetic to advanced calculus, our Math department builds strong analytical and problem-solving skills.</p>
+          <a href="#contact" class="cc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="classroom-card reveal" style="animation-delay:0.2s">
+          <div class="cc-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+            <i class="fas fa-language"></i>
+          </div>
+          <h3>Languages & Literature</h3>
+          <p>English, Hindi, and Telugu taught with a focus on communication, comprehension, and creative writing skills.</p>
+          <a href="#contact" class="cc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="classroom-card reveal" style="animation-delay:0.3s">
+          <div class="cc-icon" style="background: linear-gradient(135deg, #10b981, #059669);">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>Arts & Culture</h3>
+          <p>Visual arts, music, dance, and drama programs nurture creativity and self-expression in a vibrant cultural environment.</p>
+          <a href="#contact" class="cc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="classroom-card reveal" style="animation-delay:0.1s">
+          <div class="cc-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626);">
+            <i class="fas fa-running"></i>
+          </div>
+          <h3>Sports & Physical Education</h3>
+          <p>Cricket, football, basketball, athletics, swimming and more. Our students represent at state and national championships.</p>
+          <a href="#contact" class="cc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="classroom-card reveal" style="animation-delay:0.2s">
+          <div class="cc-icon" style="background: linear-gradient(135deg, #06b6d4, #0891b2);">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <h3>Digital Literacy & IT</h3>
+          <p>Computer science, coding, robotics, and AI fundamentals — preparing students for the technology-driven future economy.</p>
+          <a href="#contact" class="cc-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COURSES SECTION ===================== -->
+  <section class="courses section" id="courses">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-tag">Programs</div>
+        <h2 class="section-title">Choose Your <span class="highlight">Program</span></h2>
+        <p class="section-desc">From primary schooling to senior secondary, we offer comprehensive programs at every level.</p>
+      </div>
+
+      <div class="courses-filter reveal">
+        <button class="filter-btn active" data-filter="all">All Programs</button>
+        <button class="filter-btn" data-filter="primary">Primary</button>
+        <button class="filter-btn" data-filter="middle">Middle School</button>
+        <button class="filter-btn" data-filter="senior">Senior Secondary</button>
+      </div>
+
+      <div class="courses-grid" id="courses-grid">
+        <div class="course-card reveal" data-category="primary">
+          <div class="course-img-wrap">
+            <img src="images/classroom.png" alt="Primary School Program" />
+            <div class="course-badge primary">Primary</div>
+          </div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-users"></i> Class I – V</span>
+              <span><i class="fas fa-clock"></i> Full Day</span>
+            </div>
+            <h3>Foundation Years Program</h3>
+            <p>A nurturing environment where young learners build foundational skills in literacy, numeracy, and social development.</p>
+            <div class="course-footer">
+              <span class="course-fee">₹45,000 / Year</span>
+              <a href="#contact" class="btn btn-sm btn-primary">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card reveal" data-category="primary" style="animation-delay:0.1s">
+          <div class="course-img-wrap">
+            <img src="images/teacher.png" alt="Activity Based Learning" />
+            <div class="course-badge primary">Primary</div>
+          </div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-users"></i> Class II – IV</span>
+              <span><i class="fas fa-clock"></i> Weekdays</span>
+            </div>
+            <h3>Activity-Based Learning</h3>
+            <p>Learn through play, projects, and exploration. Designed to stimulate curiosity and creativity in young minds.</p>
+            <div class="course-footer">
+              <span class="course-fee free">FREE Add-on</span>
+              <a href="#contact" class="btn btn-sm btn-outline">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card reveal" data-category="middle" style="animation-delay:0.2s">
+          <div class="course-img-wrap">
+            <img src="images/about.png" alt="Middle School Program" />
+            <div class="course-badge middle">Middle School</div>
+          </div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-users"></i> Class VI – VIII</span>
+              <span><i class="fas fa-clock"></i> Full Day</span>
+            </div>
+            <h3>Middle School Excellence</h3>
+            <p>Building on primary foundations with in-depth subject knowledge, critical thinking, and co-curricular activities.</p>
+            <div class="course-footer">
+              <span class="course-fee">₹52,000 / Year</span>
+              <a href="#contact" class="btn btn-sm btn-primary">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card reveal" data-category="middle" style="animation-delay:0.3s">
+          <div class="course-img-wrap">
+            <img src="images/students.png" alt="Olympiad Training" />
+            <div class="course-badge middle">Middle School</div>
+          </div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-users"></i> Class VII – IX</span>
+              <span><i class="fas fa-clock"></i> After School</span>
+            </div>
+            <h3>Olympiad Training Program</h3>
+            <p>Intensive preparation for Math, Science, and English Olympiads at district, state, and national levels.</p>
+            <div class="course-footer">
+              <span class="course-fee">₹8,000 / Year</span>
+              <a href="#contact" class="btn btn-sm btn-primary">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card reveal" data-category="senior" style="animation-delay:0.1s">
+          <div class="course-img-wrap">
+            <img src="images/classroom.png" alt="Senior Secondary Science" />
+            <div class="course-badge senior">Senior</div>
+          </div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-users"></i> Class XI – XII</span>
+              <span><i class="fas fa-clock"></i> Full Day</span>
+            </div>
+            <h3>Science Stream (MPC/BiPC)</h3>
+            <p>Comprehensive CBSE Science stream with expert coaching for JEE, NEET, and board examinations.</p>
+            <div class="course-footer">
+              <span class="course-fee">₹68,000 / Year</span>
+              <a href="#contact" class="btn btn-sm btn-primary">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-card reveal" data-category="senior" style="animation-delay:0.2s">
+          <div class="course-img-wrap">
+            <img src="images/teacher.png" alt="Commerce Stream" />
+            <div class="course-badge senior">Senior</div>
+          </div>
+          <div class="course-body">
+            <div class="course-meta">
+              <span><i class="fas fa-users"></i> Class XI – XII</span>
+              <span><i class="fas fa-clock"></i> Full Day</span>
+            </div>
+            <h3>Commerce & Humanities Stream</h3>
+            <p>Strong foundation in business studies, economics, accountancy with guidance for CA, MBA entrance exams.</p>
+            <div class="course-footer">
+              <span class="course-fee">₹60,000 / Year</span>
+              <a href="#contact" class="btn btn-sm btn-primary">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-tag">Testimonials</div>
+        <h2 class="section-title">What Our <span class="highlight">Community Says</span></h2>
+        <p class="section-desc">Hear from students and parents who have experienced the Akshara difference.</p>
+      </div>
+
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track" id="testimonials-track">
+          <div class="testimonial-card">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"Akshara High School has been the best decision for my daughter's education. The teachers are incredibly dedicated, and the environment is both challenging and nurturing. She scored 98% in her board exams!"</p>
+            <div class="t-author">
+              <div class="t-avatar">S</div>
+              <div>
+                <strong>Mrs. Sunitha Reddy</strong>
+                <span>Parent of Class XII Student</span>
+              </div>
+              <div class="t-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"I joined Akshara in class 8 and it completely transformed my academic journey. The science labs, sports facilities, and the support from teachers helped me secure a rank in JEE Mains. Forever grateful!"</p>
+            <div class="t-author">
+              <div class="t-avatar" style="background: linear-gradient(135deg, #8b5cf6, #6d28d9);">R</div>
+              <div>
+                <strong>Rahul Varma</strong>
+                <span>Alumni – Batch of 2024, IIT Delhi</span>
+              </div>
+              <div class="t-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"As a parent, what I appreciate most is how the school balances academics with sports and arts. My son is not just a good student — he's become a confident, well-rounded young man."</p>
+            <div class="t-author">
+              <div class="t-avatar" style="background: linear-gradient(135deg, #f59e0b, #d97706);">P</div>
+              <div>
+                <strong>Mr. Prakash Rao</strong>
+                <span>Parent of Class X Student</span>
+              </div>
+              <div class="t-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-quote"><i class="fas fa-quote-left"></i></div>
+            <p class="t-text">"The cultural programs and extracurricular activities at Akshara opened doors I didn't know existed. I won the State Level Debate Championship in Class XI!"</p>
+            <div class="t-author">
+              <div class="t-avatar" style="background: linear-gradient(135deg, #10b981, #059669);">A</div>
+              <div>
+                <strong>Ananya Sharma</strong>
+                <span>Alumni – Batch of 2023, BITS Pilani</span>
+              </div>
+              <div class="t-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn" id="slider-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+          <div class="slider-dots" id="slider-dots"></div>
+          <button class="slider-btn" id="slider-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VIDEO / CTA SECTION ===================== -->
+  <section class="cta-section section">
+    <div class="cta-overlay"></div>
+    <div class="cta-bg"><img src="images/students.png" alt="Akshara Students" /></div>
+    <div class="container cta-content reveal">
+      <div class="cta-left">
+        <div class="section-tag light">Admissions 2025–26 Open</div>
+        <h2 class="section-title white">Join the Akshara Family<br /><span class="highlight-light">Start Your Journey Today</span></h2>
+        <p>Limited seats available. Applications for Academic Year 2025–26 are now open. Register early to secure your spot.</p>
+        <div class="cta-btns">
+          <a href="#contact" class="btn btn-primary" id="cta-apply-btn">Apply Now</a>
+          <a href="tel:+919876543210" class="btn btn-outline-light" id="cta-call-btn"><i class="fas fa-phone-alt"></i> Call Us</a>
+        </div>
+      </div>
+      <div class="cta-video-box">
+        <div class="play-btn" id="play-btn" aria-label="Play Video">
+          <i class="fas fa-play"></i>
+        </div>
+        <p class="video-caption">Watch Our School Tour Video</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <div class="section-tag">Contact Us</div>
+        <h2 class="section-title">Let's Keep In <span class="highlight">Touch</span></h2>
+        <p class="section-desc">We'd love to hear from you. Fill out the form and our team will reach out shortly.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Address</strong>
+              <p>Akshara High School, Plot No. 12, Jubilee Hills, Hyderabad – 500 033, Telangana, India</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210<br />+91 40 2345 6789</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <p>info@aksharahighschool.edu.in<br />admissions@aksharahighschool.edu.in</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong>Office Hours</strong>
+              <p>Monday – Saturday: 8:00 AM – 5:00 PM<br />Sunday: Closed</p>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <a href="#" class="cs-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="cs-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="cs-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="cs-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal reveal-right" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="parent-name">Parent's Name *</label>
+              <input type="text" id="parent-name" name="parent_name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="student-class">Admission For Class *</label>
+              <select id="student-class" name="student_class" required>
+                <option value="">Select Class</option>
+                <option>Class I</option><option>Class II</option><option>Class III</option>
+                <option>Class IV</option><option>Class V</option><option>Class VI</option>
+                <option>Class VII</option><option>Class VIII</option><option>Class IX</option>
+                <option>Class X</option><option>Class XI</option><option>Class XII</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="message">Message / Query</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your query or requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submit-btn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="form-success">
+            <i class="fas fa-check-circle"></i> Thank you! We'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MAP ===================== -->
+  <div class="map-wrap">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.4278!2d78.4067!3d17.4239!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s!5e0!3m2!1sen!2sin!4v1"
+      width="100%" height="350" style="border:0;" allowfullscreen loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade" title="Akshara High School Location"></iframe>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-text-akshara">AKSHARA</span>
+            <span class="logo-sub">HIGH SCHOOL</span>
+          </a>
+          <p>Nurturing Excellence, Building Futures since 1999. Providing world-class education to shape tomorrow's leaders.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home"><i class="fas fa-angle-right"></i> Home</a></li>
+            <li><a href="#about"><i class="fas fa-angle-right"></i> About Us</a></li>
+            <li><a href="#classroom"><i class="fas fa-angle-right"></i> Academics</a></li>
+            <li><a href="#courses"><i class="fas fa-angle-right"></i> Programs</a></li>
+            <li><a href="#testimonials"><i class="fas fa-angle-right"></i> Testimonials</a></li>
+            <li><a href="#contact"><i class="fas fa-angle-right"></i> Admissions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#courses"><i class="fas fa-angle-right"></i> Primary (I–V)</a></li>
+            <li><a href="#courses"><i class="fas fa-angle-right"></i> Middle School (VI–VIII)</a></li>
+            <li><a href="#courses"><i class="fas fa-angle-right"></i> Secondary (IX–X)</a></li>
+            <li><a href="#courses"><i class="fas fa-angle-right"></i> Science Stream (XI–XII)</a></li>
+            <li><a href="#courses"><i class="fas fa-angle-right"></i> Commerce/Humanities</a></li>
+            <li><a href="#courses"><i class="fas fa-angle-right"></i> Olympiad Training</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> Jubilee Hills, Hyderabad – 500 033</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> info@aksharahighschool.edu.in</li>
+            <li><i class="fas fa-clock"></i> Mon–Sat: 8:00 AM – 5:00 PM</li>
+          </ul>
+          <div class="newsletter">
+            <p>Subscribe to our newsletter:</p>
+            <div class="newsletter-form">
+              <input type="email" id="newsletter-email" placeholder="Your email address" />
+              <button type="button" id="newsletter-btn" aria-label="Subscribe">
+                <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2025 Akshara High School. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color:#ef4444"></i> for excellence in education</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP ===================== -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ===================== VIDEO MODAL ===================== -->
+  <div class="modal-overlay" id="video-modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Close"><i class="fas fa-times"></i></button>
+      <iframe id="yt-player" width="100%" height="400"
+        src="" frameborder="0"
+        allow="autoplay; encrypted-media" allowfullscreen
+        title="Akshara High School Video"></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
